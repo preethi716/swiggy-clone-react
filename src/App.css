@@ -1,0 +1,110 @@
+*{
+  margin:0;
+  padding:0;
+
+}
+.nav-bar {
+  display: flex;                 
+  align-items: center;
+  background-color: white;       
+  position: fixed;              
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.swiggy-img {
+  width: 120px;
+  cursor: pointer;
+  padding-left: 40px;
+}
+
+.outer{
+  padding:80px;
+}
+
+.inner { 
+  padding: 10px; 
+}
+
+.search-input{
+  width:260px;
+  border-radius: 8px;
+  cursor: pointer;
+  border:1px solid rgba(0, 0, 0, 0.3);
+  padding:5px;
+}
+
+.search-btn,.filter-btn{
+  padding:2px;
+  width:80px;
+  border-radius: 8px;
+  cursor: pointer;
+  color:black;
+  background-color:white;
+  border:1px solid rgba(0, 0, 0, 0.3);
+  padding:2px;
+  margin-left:5px;
+
+}
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  padding:2px;
+}
+.card{
+  display:flex;
+  flex-direction:column;
+  width:260px;
+  height:275px;
+  cursor:pointer;
+  transition: transform 0.3s ease;
+}
+
+.card:hover{
+  transform: scale(0.92);
+
+}
+
+.cardData{
+  display:flex;
+  flex-direction:column;
+  padding:8px 4px;
+  margin:0;
+  
+}
+
+.res-name {
+  font-size: 16px;
+  font-weight: 600;
+    margin:0;
+
+  
+}
+
+.rating {
+  font-size: 14px;
+  font-weight: 500;
+    margin:0;
+
+}
+
+.image{
+  width:250px;
+  height:170px;
+  border-radius:16px;
+  cursor:pointer;
+  object-fit:cover;
+}
+
+.cuisines,.area{
+  font-size: 14px;
+  overflow:hidden;
+  margin:0;
+  flex-wrap:wrap;
+  object-fit:cover;
+
+}
